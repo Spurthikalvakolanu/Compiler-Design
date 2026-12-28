@@ -96,6 +96,6 @@ print("\nFIRST:")
 for nt in grammar:
     print(nt, ":", FIRST[nt])
 
-print("\nFOLLOW:")
+print("\nFOLLOWWW:")
 for nt in grammar:
     print(nt, ":", FOLLOW[nt])
