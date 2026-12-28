@@ -4,6 +4,11 @@ grammar = {}
 FIRST = {}
 FOLLOW = {}
 
+def greet():
+    print("Hello World")
+
+greet()
+
 # Input
 n = int(input("Enter number of productions: "))
 for _ in range(n):
